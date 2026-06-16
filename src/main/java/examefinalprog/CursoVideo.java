@@ -25,8 +25,9 @@ public class CursoVideo extends Curso implements Inscribible {
         return this.getPrecio() + horas*2;
     }
     
-    public void inscribirse(){
-        System.out.println("Alumno inscrito en curso on-line");
+    public boolean inscribirse(String alumno){
+        System.out.println("Alumno " + alumno + " inscrito en curso on-line");
+        return true;
     }
     
 }
